@@ -1,10 +1,10 @@
 Welcome to the testprj wiki!
 # 2019年第二学期前端专业综合实践项目列表
 
-| 组号 | 成员 | 项目链接 |
-| ------ | ------ | ------ |
-| 1 |  严玮琪、刘铭恺、王天文、周奎宇、唐浩荣| https://github.com/564988683/car- |
-| 2 |  张洋、黄刚、鲜仕豪、李茂松| https://github.com/lmssssss/lmss-1 |
+| 组号 | 成员 | 项目链接 | 问题 |
+| ------ | ------ | ------ |------ |
+| 1 |  严玮琪、刘铭恺、王天文、周奎宇、唐浩荣| https://github.com/564988683/car- |zenhub上无里程碑、无任务、没有分配任务到人|
+| 2 |  张洋、黄刚、鲜仕豪、李茂松| https://github.com/lmssssss/lmss-1 ||
 | 3 |  黄瑞芹、屈中兵、白露、戴航| https://github.com/by136/myfirst  |
 | 4 |  王桂兵、周巧、黄辉、李烨彬、吴益银| https://github.com/Bing-b/Ningmeng |
 | 5 |  吕颖智、梁紫音、杨嘉浩、罗嘉兴、张真玮| https://github.com/lvyingzhi/Team-Work |
