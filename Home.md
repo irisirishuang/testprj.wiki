@@ -3,8 +3,8 @@ Welcome to the testprj wiki!
 
 | 组号 | 成员 | 项目链接 | 问题 |
 | ------ | ------ | ------ |------ |
-| 1 |  严玮琪、刘铭恺、王天文、周奎宇、唐浩荣| https://github.com/564988683/car- |1、过程文档没有上wiki(第七周)|
-| 2 |  张洋、黄刚、鲜仕豪、李茂松| https://github.com/lmssssss/lmss-1 |1、wiki文档没有换行，需要修改格式|
+| 1 |  严玮琪、刘铭恺、王天文、周奎宇、唐浩荣| https://github.com/564988683/car- |1、过程文档没有上wiki </br>2、没有看到迭代报告(第七周)|
+| 2 |  张洋、黄刚、鲜仕豪、李茂松| https://github.com/lmssssss/lmss-1 |1、wiki文档没有换行，需要修改格式</br>2、没有看到迭代报告|
 | 3 |  黄瑞芹、屈中兵、白露、戴航| https://github.com/by136/myfirst  |1、zenhub上无里程碑、无任务、没有分配任务到人<br>2、wiki目录未创建，过程文档没有上wiki|
 | 4 |  王桂兵、周巧、黄辉、李烨彬、吴益银| https://github.com/Bing-b/Ningmeng |1、zenhub任务没有拆分到个人，需要拆分到每个人，并且一项小任务一个卡片<br>2、wiki目录是方案文档目录，最好方案文档放一个页面就可以了，因为后续还有其他文档要写到wiki上|
 | 5 |  吕颖智、梁紫音、杨嘉浩、罗嘉兴、张真玮| https://github.com/lvyingzhi/Team-Work |完成较好|
