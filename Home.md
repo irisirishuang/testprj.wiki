@@ -7,9 +7,9 @@ Welcome to the testprj wiki!
 | 2 |  张洋、黄刚、鲜仕豪、李茂松| https://github.com/lmssssss/lmss-1 |1、wiki文档没有换行，需要修改格式<br>2、没有看到迭代报告|
 | 3 |  黄瑞芹、屈中兵、白露、戴航| https://github.com/by136/myfirst  |1、设计文档没有上wiki<br>2、没有看到迭代报告|
 | 4 |  王桂兵、周巧、黄辉、李烨彬、吴益银| https://github.com/Bing-b/Ningmeng |完成较好|
-| 5 |  吕颖智、梁紫音、杨嘉浩、罗嘉兴、张真玮| https://github.com/lvyingzhi/Team-Work |完成较好|
-| 6 |  黄涓、杨鑫、陈珂宇、唐子晴、甘策宇| https://github.com/group66/funny-travel |1、zenhub上没有分配任务到组员|
-| 7 |  王鹏鉴、黄婷婷、苟松、黄超荣、叶浩| https://github.com/hard-hi/Game-forum |1、任务拆分太粗，看不出来具体在做什么，没有分配任务到人<br>2、过程文档没有上wiki|
+| 5 |  吕颖智、梁紫音、杨嘉浩、罗嘉兴、张真玮| https://github.com/lvyingzhi/Team-Work |完成较好，需要在每个迭代结束补充一份迭代回顾会报告|
+| 6 |  黄涓、杨鑫、陈珂宇、唐子晴、甘策宇| https://github.com/group66/funny-travel |1、wiki没有小组成员介绍 <br>2、缺迭代回顾和报告|
+| 7 |  王鹏鉴、黄婷婷、苟松、黄超荣、叶浩| https://github.com/hard-hi/Game-forum |1、wiki上只有目录，没有任何内容|
 | 8 |  廖绍强、叶彦辰、冯梦雨、陈淳伟、易婷| https://github.com/MooozzZ/DBK |1、zenhub上无里程碑、无任务、没有分配任务到人<br>2、wiki目录未创建，过程文档没有上wiki|
 | 9 |  熊浩宇、何涛、杨磊鑫| https://github.com/ioslides/uCraft-music-player |1、zenhub上无里程碑、无任务、没有分配任务到人<br>2、wiki目录未创建，只有主页，过程文档没有上wiki|
 
